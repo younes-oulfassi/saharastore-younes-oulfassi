@@ -1,0 +1,1 @@
+export default function Footer(){return <footer className="site-footer"><a className="brand brand-footer" href="#accueil"><span className="brand-mark">S<span>✳</span></span><span>SaharaStore</span></a><span>Les idées prennent forme ici.</span><span>© 2026 SaharaStore</span></footer>;}
